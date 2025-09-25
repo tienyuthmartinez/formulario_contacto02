@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            PROYECTO_WEB
+        </div>
+        <nav class="menus">
+            <ul class="lista_menu">
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Nosotros</a></li>
+                <li><a href="#">Servicio</a></li>
+                <li><a href="#">Contactos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="registros">
+            <form action="#" method="post" class="registro_usuario">
+
+                <div class="registro_h2">Registro de Usuario</div>
+                <div class="dato">
+                    <div>Nombre:</div>
+                    <input type="text" name="nombre" required>
+                </div>
+                <br>
+
+                <div class="dato">
+                    <div>Apellidos:</div>
+                    <input type="text" name="apellidos" required>
+                </div>
+                <br>
+
+                <div class="dato">
+                    <div>Edad:</div>
+                    <input type="number" name="edad" min="0" required>
+                </div>
+                <br>
+
+                <div class="dato">
+                    <div>Email:</div>
+                    <input type="email" name="email" required>
+                </div>
+                <br>
+
+                <div class="enviar">
+                <button type="submit">Enviar</button>
+                </div>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
